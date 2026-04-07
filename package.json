@@ -1,0 +1,30 @@
+{
+  "name": "opal-ui",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A shadcn-compatible component registry.",
+  "scripts": {
+    "build:registry": "tsx scripts/build-registry.ts",
+    "typecheck": "tsc --noEmit",
+    "serve:registry": "npx --yes serve public -l 4000"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.7.0",
+    "tailwind-merge": "^2.5.4"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
